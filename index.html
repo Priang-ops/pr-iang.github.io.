@@ -1052,6 +1052,7 @@ if(k===0){ket='Tarif 0% berlaku jika syaratnya dipenuhi.';}else if(!(l>0&&d>0)){
 else{n=u*(1500000+l*d*1350000)*k;ket=`${u} × [Rp1.500.000 + (${l} ha × ${d} × Rp1.350.000)]${k<1?' × 25%':''}`;}}
 $('#c-out').innerHTML=`Jasa PR-iang (${j}): <strong>${rp(JASA[j])}</strong><br>Estimasi PNBP: <strong>${rp(n)}</strong><br><small>${ket}</small><hr>Total estimasi: <strong>${rp(JASA[j]+n)}</strong>`;};
 $('#estimasi').addEventListener('input',hitung);hitung();
+})();
 </script><script>(()=>{const $=q=>document.querySelector(q),f=$('#req'),st=[...f.querySelectorAll('.step')],pill=f.querySelectorAll('.pills span'),out=$('#req-out');
 let n=0,berkas=[];const inp=$('#r-berkas'),ul=$('#berkas-list');
 const show=()=>{st.forEach((x,i)=>{x.hidden=i!==n;pill[i].classList.toggle('on',i===n);});$('#prev').hidden=!n;$('#next').hidden=n===3;$('#kirim').hidden=n!==3;};
